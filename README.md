@@ -45,6 +45,7 @@ Curated list of AI tools for developers.
 
 | Tool | Description | Link | Tags |
 | --- | --- | --- | --- |
+| Agent QA | Source-available CLI and MCP server for writing and running natural-language web and mobile tests. | https://github.com/vostride/agent-qa | `agentic-testing`, `e2e`, `web`, `mobile` |
 | Diffblue Cover | Uses AI to automatically generate and maintain Java unit tests. | https://www.diffblue.com | `java`, `unit-tests`, `automation` |
 | Mabl | Low-code test automation with auto-healing and intelligent insights. | https://www.mabl.com | `e2e`, `regression`, `qa` |
 | Momentic | AI-native end-to-end testing focused on speed and maintainability. | https://momentic.ai | `e2e`, `ai-native`, `web` |
